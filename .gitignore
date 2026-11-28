@@ -1,0 +1,20 @@
+*.json
+'# Post-Quantum E2EE Messaging with Sealed Sender
+
+Zero-knowledge Go/PostgreSQL WebSocket relay + Dart CLI client ( v9.0.1) with hybrid **PQXDH (Curve25519 + Kyber)**, **Double Ratchet**, **Sealed Sender ()**, **Ed25519 challenge-response auth**, and **durable JSON keystore persistence**.
+
+## Quickstart
+1. Server: 
+2. Client: Running build hooks...
+Compiling client...
+Running link hooks...
+Generating snapshot for client...
+Generated: /home/ayanchamourya/mmm-portfolio/client/build_out/bundle/lib/libdartaotclient.so
+OTP requested for +911111111111 (check Go server logs in Tab 1).
+Enter 6-digit OTP from server logs: 
+' > ~/mmm-portfolio/README.md && cd ~/mmm-portfolio && git init && git status -s*/pubspec.json
+client/build_out/
+client/.dart_tool/
+*.so
+*.exe
+.env

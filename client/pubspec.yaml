@@ -1,0 +1,10 @@
+name: mmm_client
+description: MMM Phase 4 E2EE Dart CLI Client
+publish_to: none
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  cryptography: ^2.7.0
+  libsignal: ^9.0.1
